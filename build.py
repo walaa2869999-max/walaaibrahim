@@ -34,8 +34,7 @@ C = {
   sub='مهندسة اختارت التسويق. أبني لعلامتك استراتيجية واضحة، وأستخدم أدوات الذكاء الاصطناعي لتنفيذ المحتوى والإعلانات والفيديو بشكل أسرع وأوفر. وأعلّم فريقك يعمل نفس الشيء.',
   cta1='احجز استشارة', cta2='تصفّح الورش',
   proof_nidus='مؤسِّسة Nidus Marketing', proof_lang='عربي · English',
-  chips=['استراتيجية تسويق','إعلانات Meta و Google','فيديو بالذكاء الاصطناعي'],
-  cap_role='مستشارة تسويق', scroll='مرّر',
+  scroll='مرّر',
   outline='تسويق',
   marquee=['استراتيجية تسويق','إدارة السوشيال ميديا','إعلانات Meta','إعلانات Google','محتوى عربي وإنجليزي','فيديو بالذكاء الاصطناعي','هوية تجارية','بودكاست','ورش تسويق','تحليل منافسين'],
   paths_pill='اختر مسارك', paths_h='كيف أقدر <em>أساعدك</em>', paths_lead='نفس العقلية التسويقية، بأربع طرق حسب احتياجك.',
@@ -143,8 +142,7 @@ C = {
   sub="An engineer who chose marketing. I build clear strategies for UAE brands, then use AI tools to ship content, ads and video faster and leaner. And I teach your team to do the same.",
   cta1='Book a consultation', cta2='Explore workshops',
   proof_nidus='Founder, Nidus Marketing', proof_lang='English · عربي',
-  chips=['Marketing strategy','Meta & Google Ads','AI video'],
-  cap_role='Marketing Consultant', scroll='SCROLL',
+  scroll='SCROLL',
   outline='MARKETING',
   marquee=['Marketing Strategy','Social Media Management','Meta Ads','Google Ads','Arabic & English Content','AI Video Production','Brand Identity','Podcasts','Marketing Workshops','Competitor Research'],
   paths_pill='Choose your path', paths_h='How I can <em>help</em>', paths_lead='One marketing mindset, four ways to work together.',
@@ -417,11 +415,7 @@ def page(L):
    </div>
   </div>
   <figure class="portrait">
-   <div class="portrait__frame"><img src="/assets/walaa-ibrahim.webp" alt="{e(t['og_alt'])}" width="800" height="1000" fetchpriority="high">
-    <figcaption class="portrait__cap"><div><b>{e(t['brand'])}</b><span>{e(t['cap_role'])}</span></div></figcaption></div>
-   <span class="chip chip--1"><i></i>{e(t['chips'][0])}</span>
-   <span class="chip chip--2"><i></i>{e(t['chips'][1])}</span>
-   <span class="chip chip--3"><i></i>{e(t['chips'][2])}</span>
+   <div class="portrait__frame"><img src="/assets/walaa-ibrahim.webp" alt="{e(t['og_alt'])}" width="800" height="1000" fetchpriority="high"></div>
   </figure>
  </div>
  <div class="scroll-cue" aria-hidden="true">{e(t['scroll'])}</div>
