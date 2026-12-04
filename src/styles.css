@@ -314,9 +314,13 @@ section{position:relative}
 @media (max-width:860px){
   body{font-size:16px}
   .section{padding:86px 0}
-  .hero{padding-top:120px}
+  .hero{padding-top:96px}
+  .hero__grid{gap:32px}
+  .hero__copy{display:grid;justify-items:start}
+  .hero__ctas{grid-row:3;margin-top:16px}
+  .hero__sub{grid-row:4;margin:18px 0 24px}
   .hero__grid,.story,.nidus__grid,.faq,.contact__grid,.teams{grid-template-columns:1fr}
-  .portrait{width:min(86%,380px);order:-1;margin-top:10px}
+  .portrait{width:min(86%,380px)}
   .chip--1{inset-inline-start:-14px}.chip--2{inset-inline-end:-14px}.chip--3{inset-inline-start:-14px}
   .services{grid-template-columns:1fr}
   .workshops{grid-template-columns:1fr}
@@ -344,8 +348,9 @@ section{position:relative}
   .footer__grid{grid-template-columns:1fr}
   .proof .sep{display:none}
   .chip{font-size:12.5px;padding:8px 12px}
-  .hero h1 .h1-display{font-size:clamp(38px,11vw,56px)}
-  [lang=ar] .hero h1 .h1-display{font-size:clamp(30px,8.6vw,44px)}
+  .hero h1 .h1-name{margin:12px 0 8px}
+  .hero h1 .h1-display{font-size:clamp(32px,9vw,46px)}
+  [lang=ar] .hero h1 .h1-display{font-size:clamp(28px,7.7vw,40px)}
   .h2{font-size:clamp(34px,10vw,52px)}
   .fab{width:54px;height:54px;bottom:16px;inset-inline-end:16px}
 }

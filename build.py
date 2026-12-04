@@ -405,7 +405,7 @@ def page(L):
  <div class="glow glow--pink"></div><div class="glow glow--teal"></div>
  <div class="outline-word" aria-hidden="true">{e(t['outline'])}</div>
  <div class="wrap hero__grid">
-  <div>
+  <div class="hero__copy">
    <span class="pill">{e(t['kicker'])}</span>
    <h1 id="h1"><span class="h1-name">{e(t['h1_name'])}</span><span class="h1-display">{e(t['h1_a'])}<em>{e(t['h1_b'])}</em></span></h1>
    <p class="hero__sub">{e(t['sub'])}</p>
