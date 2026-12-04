@@ -12,13 +12,13 @@
 - Education: Bachelor's degree in Computer Engineering and Automatic Control, Tishreen University
 - Languages: Arabic (native) and English (professional)
 - Experience: Marketing & Content Specialist at a multi-specialty medical centre in Sharjah (2026; strategy for 26 departments and 34 doctors); Digital Marketing Specialist at Quarter Accounting, Dubai (2024–2026; five social platforms, Meta and Google Ads, events, company investment podcast from concept to publication); freelance graphic designer (2023–2024); data annotator for machine learning training data (2021–2022); ICDL instructor (2020–2021)
-- Tools: Meta Ads Manager, Google Ads, ChatGPT, Claude, Gemini, Canva, Adobe Photoshop, Adobe Illustrator, CapCut, AI video generation tools
+- Tools: Meta Ads Manager, Google Ads, ChatGPT, Claude, Gemini, visual design tools, CapCut, AI video generation tools
 
 ## Services
 
 - Marketing strategy & planning: A full marketing plan and content calendar built on clear goals, from small businesses to multi-department medical centres.
 - Social media management: Instagram, Facebook, LinkedIn, TikTok and Snapchat: design, publishing and follow-up end to end.
-- Arabic & English design and content: Photoshop and Illustrator design and bilingual copy, with one consistent visual identity across platforms.
+- Arabic & English design and content: Visual design for digital platforms and advertising campaigns, paired with Arabic and English copy that reflects your brand identity and voice.
 - Paid Advertising Campaign Management: Plan, launch and manage paid campaigns across all digital platforms, with audience targeting, budget allocation and performance measurement.
 - Video production: Promo videos, doctor and service introductions and reels, edited in CapCut and AI video tools.
 - Brand identity: Logo, colour, typography and voice. Four pillars that create consistency, and consistency creates recognition.
@@ -83,7 +83,7 @@ No. Walaa is based between Dubai and Sharjah, works in person across the UAE, an
 No. They are built for marketers and business owners with no coding. You need a laptop or phone and accounts on the tools we use, and we go step by step.
 
 ### Which tools do you teach?
-We choose ad management tools based on the platform, including Meta Ads Manager and Google Ads. Training can also cover AI writing tools such as ChatGPT, Claude and Gemini; Canva, Photoshop and Illustrator for design; and CapCut and AI video generation tools for editing. We pick based on what the team needs.
+We choose ad management tools based on the platform, including Meta Ads Manager and Google Ads. Training can also cover AI writing tools such as ChatGPT, Claude and Gemini; visual design tools; and CapCut and AI video generation tools for editing. We pick based on what the team needs.
 
 ### How much does a consultation or workshop cost?
 It depends on the service, team size and duration. Send the details on WhatsApp and you will get a clear proposal with no commitment.
@@ -109,7 +109,7 @@ Walaa is the consultant and trainer who works with you directly on strategy and 
 صُمّمت الورش للمسوّقين وأصحاب المشاريع من دون حاجة إلى معرفة بالبرمجة. يكفي حاسوب محمول أو هاتف وحساب على الأدوات المستخدمة، ونطبّق التمارين خطوة بخطوة.
 
 ### ما الأدوات التي يشملها التدريب؟
-نختار أدوات إدارة الحملات بحسب المنصة، ومنها Meta Ads Manager وGoogle Ads. وتشمل أدوات التدريب أيضاً وChatGPT وClaude وGemini للكتابة، وCanva وPhotoshop وIllustrator للتصميم، وCapCut وأدوات توليد الفيديو. نختار الأدوات وفق احتياجات الفريق.
+نختار أدوات إدارة الحملات بحسب المنصة، ومنها Meta Ads Manager وGoogle Ads. ويشمل التدريب أيضاً أدوات الكتابة مثل ChatGPT وClaude وGemini، وأدوات التصميم البصري، وأدوات إنتاج الفيديو مثل CapCut. نختار الأدوات وفق احتياجات الفريق.
 
 ### كم تبلغ تكلفة الاستشارة أو الورشة؟
 تختلف التكلفة بحسب الخدمة وحجم الفريق والمدة. أرسل التفاصيل عبر واتساب لتتلقّى عرضاً يوضّح التكلفة من دون التزام.
@@ -123,7 +123,7 @@ Walaa is the consultant and trainer who works with you directly on strategy and 
 ## الخدمات
 - استراتيجية وخطة تسويق: خطة تسويق شاملة وتقويم محتوى مبني على أهداف واضحة، من شركات صغيرة إلى مراكز طبية متعددة الأقسام.
 - إدارة منصات التواصل الاجتماعي: Instagram و Facebook و LinkedIn و TikTok و Snapchat: تصميم ونشر ومتابعة من البداية للنهاية.
-- تصميم ومحتوى عربي وإنجليزي: تصاميم Photoshop و Illustrator وكتابة محتوى بلغتين، بهوية بصرية ثابتة على كل المنصات.
+- تصميم ومحتوى عربي وإنجليزي: تصميم مواد بصرية للمنصات الرقمية والحملات الإعلانية، وكتابة محتوى بالعربية والإنجليزية يعكس هوية علامتك التجارية ونبرة خطابها.
 - إدارة الحملات الإعلانية المموّلة: تخطيط الحملات المموّلة وإطلاقها وإدارتها على جميع المنصات الرقمية، مع استهداف الجمهور وتوزيع الميزانية وقياس الأداء.
 - إنتاج الفيديو: فيديوهات ترويجية وتعريف بالأطباء والخدمات ومقاطع فيديو قصيرة، بتحرير CapCut وأدوات الفيديو بالذكاء الاصطناعي.
 - هوية العلامة التجارية: شعار، ألوان، خطوط، ونبرة صوت. أربعة أعمدة تصنع الاتساق، والاتساق يصنع التذكّر.

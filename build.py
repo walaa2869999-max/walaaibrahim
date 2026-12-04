@@ -58,7 +58,7 @@ C = {
   services=[
     ('استراتيجية وخطة تسويق','خطة تسويق شاملة وتقويم محتوى مبني على أهداف واضحة، من شركات صغيرة إلى مراكز طبية متعددة الأقسام.','تحليل وتخطيط أسرع'),
     ('إدارة منصات التواصل الاجتماعي','Instagram و Facebook و LinkedIn و TikTok و Snapchat: تصميم ونشر ومتابعة من البداية للنهاية.','أفكار محتوى ونسخ'),
-    ('تصميم ومحتوى عربي وإنجليزي','تصاميم Photoshop و Illustrator وكتابة محتوى بلغتين، بهوية بصرية ثابتة على كل المنصات.','كتابة وتصميم مساعد'),
+    ('تصميم ومحتوى عربي وإنجليزي','تصميم مواد بصرية للمنصات الرقمية والحملات الإعلانية، وكتابة محتوى بالعربية والإنجليزية يعكس هوية علامتك التجارية ونبرة خطابها.','كتابة وتصميم مساعد'),
     ('إدارة الحملات الإعلانية المموّلة','تخطيط الحملات المموّلة وإطلاقها وإدارتها على جميع المنصات الرقمية، مع استهداف الجمهور وتوزيع الميزانية وقياس الأداء.','نسخ واختبارات A/B'),
     ('إنتاج الفيديو','فيديوهات ترويجية وتعريف بالأطباء والخدمات ومقاطع فيديو قصيرة، بتحرير CapCut وأدوات الفيديو بالذكاء الاصطناعي.','توليد وتحرير فيديو'),
     ('هوية العلامة التجارية','شعار، ألوان، خطوط، ونبرة صوت. أربعة أعمدة تصنع الاتساق، والاتساق يصنع التذكّر.','استكشاف اتجاهات بصرية'),
@@ -105,7 +105,7 @@ C = {
     ('ما المقصود بالتسويق المدعوم بالذكاء الاصطناعي؟','يبدأ العمل بفهم الجمهور ووضع الاستراتيجية وتحديد هوية العلامة وأهداف الحملات. تساعد أدوات الذكاء الاصطناعي على كتابة المحتوى وتوليد الأفكار وتحرير الفيديو وتحليل المنافسين واختبار الإعلانات في وقت أقل وبتكلفة أقل.'),
     ('هل تقتصر خدماتك على الشركات في دبي؟','أعمل حضورياً مع الشركات في جميع أنحاء الإمارات، وعن بُعد مع العملاء في الخليج وخارجه.'),
     ('هل تتطلب ورش العمل خبرة تقنية؟','صُمّمت الورش للمسوّقين وأصحاب المشاريع من دون حاجة إلى معرفة بالبرمجة. يكفي حاسوب محمول أو هاتف وحساب على الأدوات المستخدمة، ونطبّق التمارين خطوة بخطوة.'),
-    ('ما الأدوات التي يشملها التدريب؟','نختار أدوات إدارة الحملات بحسب المنصة، ومنها Meta Ads Manager وGoogle Ads. وتشمل أدوات التدريب أيضاً وChatGPT وClaude وGemini للكتابة، وCanva وPhotoshop وIllustrator للتصميم، وCapCut وأدوات توليد الفيديو. نختار الأدوات وفق احتياجات الفريق.'),
+    ('ما الأدوات التي يشملها التدريب؟','نختار أدوات إدارة الحملات بحسب المنصة، ومنها Meta Ads Manager وGoogle Ads. ويشمل التدريب أيضاً أدوات الكتابة مثل ChatGPT وClaude وGemini، وأدوات التصميم البصري، وأدوات إنتاج الفيديو مثل CapCut. نختار الأدوات وفق احتياجات الفريق.'),
     ('كم تبلغ تكلفة الاستشارة أو الورشة؟','تختلف التكلفة بحسب الخدمة وحجم الفريق والمدة. أرسل التفاصيل عبر واتساب لتتلقّى عرضاً يوضّح التكلفة من دون التزام.'),
     ('هل يمكنكم إدارة حساباتنا؟','تتولّى Nidus Marketing إدارة منصات التواصل الاجتماعي والإعلانات. ويمكن أيضاً تدريب فريقك ليتولّى الإدارة بنفسه.'),
     ('ما الفرق بين خدمات ولاء وخدمات Nidus Marketing؟','تعمل ولاء معك مباشرةً على الاستراتيجية والتدريب. وتتولّى وكالتها Nidus Marketing المشاريع الأكبر، ومنها بناء الهوية وإنتاج المحتوى وإدارة الحملات.'),
@@ -166,7 +166,7 @@ C = {
   services=[
     ('Marketing strategy & planning','A full marketing plan and content calendar built on clear goals, from small businesses to multi-department medical centres.','Faster analysis & planning'),
     ('Social media management','Instagram, Facebook, LinkedIn, TikTok and Snapchat: design, publishing and follow-up end to end.','Content ideas & copy'),
-    ('Arabic & English design and content','Photoshop and Illustrator design and bilingual copy, with one consistent visual identity across platforms.','Assisted writing & design'),
+    ('Arabic & English design and content','Visual design for digital platforms and advertising campaigns, paired with Arabic and English copy that reflects your brand identity and voice.','Assisted writing & design'),
     ('Paid Advertising Campaign Management','Plan, launch and manage paid campaigns across all digital platforms, with audience targeting, budget allocation and performance measurement.','Copy variants & A/B tests'),
     ('Video production','Promo videos, doctor and service introductions and reels, edited in CapCut and AI video tools.','AI video generation & editing'),
     ('Brand identity','Logo, colour, typography and voice. Four pillars that create consistency, and consistency creates recognition.','Exploring visual directions'),
@@ -213,7 +213,7 @@ C = {
     ('What is an AI-powered marketing consultant?','Real marketing comes first: audience insight, strategy, identity and campaigns. AI is the tool that makes execution faster and leaner: copywriting, ideation, video editing, competitor analysis and ad testing. Judgement and taste stay human.'),
     ('Do you only work with companies in Dubai?','No. Walaa is based between Dubai and Sharjah, works in person across the UAE, and online with clients in the GCC and beyond.'),
     ('Do the workshops need technical skills?','No. They are built for marketers and business owners with no coding. You need a laptop or phone and accounts on the tools we use, and we go step by step.'),
-    ('Which tools do you teach?','We choose ad management tools based on the platform, including Meta Ads Manager and Google Ads. Training can also cover AI writing tools such as ChatGPT, Claude and Gemini; Canva, Photoshop and Illustrator for design; and CapCut and AI video generation tools for editing. We pick based on what the team needs.'),
+    ('Which tools do you teach?','We choose ad management tools based on the platform, including Meta Ads Manager and Google Ads. Training can also cover AI writing tools such as ChatGPT, Claude and Gemini; visual design tools; and CapCut and AI video generation tools for editing. We pick based on what the team needs.'),
     ('How much does a consultation or workshop cost?','It depends on the service, team size and duration. Send the details on WhatsApp and you will get a clear proposal with no commitment.'),
     ('Can you run our accounts instead of training us?','Yes. Full social media and ads management is available through Nidus Marketing, and training is there if you want your team to become independent.'),
     ('What is the difference between Walaa and Nidus Marketing?','Walaa is the consultant and trainer who works with you directly on strategy and training. Nidus Marketing is her agency, which delivers larger projects: identity, content and campaign management.'),
@@ -235,7 +235,7 @@ C = {
   person_job=['AI-Powered Marketing Consultant','AI Marketing Strategist','Marketing Consultant','Founder of Nidus Marketing'],
 ),
 }
-TOOLS = ['Meta Ads Manager','Google Ads','ChatGPT','Claude','Gemini','Canva','Adobe Photoshop','Adobe Illustrator','CapCut','AI Video Tools','Instagram','TikTok','LinkedIn','Snapchat']
+TOOLS = ['Meta Ads Manager','Google Ads','ChatGPT','Claude','Gemini','Visual Design Tools','CapCut','AI Video Tools','Instagram','TikTok','LinkedIn','Snapchat']
 
 ICONS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></symbol>
@@ -630,7 +630,7 @@ def llms():
 - Education: Bachelor's degree in Computer Engineering and Automatic Control, Tishreen University
 - Languages: Arabic (native) and English (professional)
 - Experience: Marketing & Content Specialist at a multi-specialty medical centre in Sharjah (2026; strategy for 26 departments and 34 doctors); Digital Marketing Specialist at Quarter Accounting, Dubai (2024–2026; five social platforms, Meta and Google Ads, events, company investment podcast from concept to publication); freelance graphic designer (2023–2024); data annotator for machine learning training data (2021–2022); ICDL instructor (2020–2021)
-- Tools: Meta Ads Manager, Google Ads, ChatGPT, Claude, Gemini, Canva, Adobe Photoshop, Adobe Illustrator, CapCut, AI video generation tools
+- Tools: Meta Ads Manager, Google Ads, ChatGPT, Claude, Gemini, visual design tools, CapCut, AI video generation tools
 
 ## Services
 
