@@ -28,15 +28,6 @@
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
   $$('.rv').forEach(el => io.observe(el));
 
-  // count-up
-  const co = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    const el = e.target, to = +el.dataset.count, t0 = performance.now();
-    const step = t => { const p = Math.min((t - t0) / 1400, 1); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step); co.unobserve(el);
-  }), { threshold: .6 });
-  $$('[data-count]').forEach(el => co.observe(el));
-
   // method stages (auto-cycling tabs)
   const tabs = $$('.stages [role=tab]'), panels = $$('.stage-panel'), bar = $('.progress i'), cur = $('[data-stage-cur]');
   let idx = 0, timer;

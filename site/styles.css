@@ -226,12 +226,6 @@ section{position:relative}
 .timeline h3{font-size:20px;margin:4px 0}
 .timeline h3 span{color:var(--muted);font-weight:400;font-size:16px}
 .timeline p{color:var(--ink-2);font-size:15.5px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
-.stat{padding:26px;border-radius:22px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
-.stat b{display:block;font-size:clamp(40px,4.6vw,62px);line-height:1;font-weight:700;letter-spacing:-.03em}
-.stat b sup{color:var(--pink);font-size:.5em}
-.stat>span{display:block;margin-top:10px;color:var(--muted);font-size:13.5px;letter-spacing:.14em;text-transform:uppercase}
-[lang=ar] .stat>span{letter-spacing:0;font-size:15px;text-transform:none}
 
 /* ---------- nidus ---------- */
 .nidus{background:radial-gradient(90% 120% at 0% 100%,rgba(110,75,176,.45),transparent 60%),radial-gradient(70% 90% at 100% 0%,rgba(234,143,203,.25),transparent 60%),#120a24}
@@ -326,7 +320,6 @@ section{position:relative}
   .chip--1{inset-inline-start:-14px}.chip--2{inset-inline-end:-14px}.chip--3{inset-inline-start:-14px}
   .services{grid-template-columns:1fr}
   .workshops{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
   .header__cta-text{display:none}
   .mobile-nav{position:fixed;inset:0;z-index:45;background:rgba(10,7,20,.96);backdrop-filter:blur(10px);padding:110px 24px 30px;display:flex;flex-direction:column;gap:6px;
     opacity:0;pointer-events:none;transition:opacity .3s}

@@ -92,7 +92,6 @@ C = {
     ('2021 – 2022','تجهيز بيانات لتدريب نماذج تعلّم الآلة','عمل حر','تنظيم ومعالجة بيانات صوتية لتدريب نماذج الذكاء الاصطناعي. كانت هذه تجربتي الأولى في إعداد بيانات تدريب نماذج الذكاء الاصطناعي.',False),
     ('2020 – 2021','مدرّبة ICDL','اللاذقية','تدريب المهارات الرقمية لمتعلمين من خلفيات مختلفة، وتكييف الشرح حسب مستوى كل شخص.',False),
   ],
-  stats=[('2','+','سنوات تسويق في الإمارات'),('5','','منصات تواصل أديرها'),('26','','قسماً طبياً بخطة واحدة'),('2','','لغتان: العربية والإنجليزية')],
   nidus_pill='شركتي', nidus_h='Nidus <em>Marketing</em>',
   nidus_tag='Where ideas originate.',
   nidus_p='أسّست Nidus Marketing في دبي لتطوير استراتيجيات تسويقية تجمع بناء الهوية وإنتاج المحتوى والوصول إلى الجمهور وإدارة الحملات ضمن خطة واحدة.',
@@ -200,7 +199,6 @@ C = {
     ('2021 – 2022','Data Annotator, Machine Learning','Freelance','Organised and processed audio data to train machine learning models. Where my relationship with AI started, from the inside.',False),
     ('2020 – 2021','ICDL Instructor','Latakia','Taught digital skills to learners from different backgrounds, adapting the method to each level.',False),
   ],
-  stats=[('2','+','Years of UAE marketing'),('5','','Social platforms managed'),('26','','Medical departments, one plan'),('2','','Languages: AR & EN')],
   nidus_pill='My company', nidus_h='Nidus <em>Marketing</em>',
   nidus_tag='Where ideas originate.',
   nidus_p="I built Nidus as a place where ideas don't just happen; they originate. A Dubai marketing and branding agency that ties visibility, content, followers and clicks to one strategy, because none of them work alone.",
@@ -325,7 +323,6 @@ def page(L):
     teams_steps = ''.join(f'<li>{e(s)}</li>' for s in t['teams_steps'])
     team_wa = e('مرحباً ولاء، بدنا تدريب لفريق التسويق عندنا.' if L == 'ar' else 'Hi Walaa, we would like in-house AI marketing training for our team.')
     tl = ''.join(f'''<li class="rv{' now' if now else ''}"><time>{e(y)}</time><h3>{e(r)} <span>· {e(org)}</span></h3><p>{e(d)}</p></li>''' for y, r, org, d, now in t['timeline'])
-    stats = ''.join(f'<div class="stat rv"><b><span data-count="{n}">{n}</span><sup>{s}</sup></b><span>{e(l)}</span></div>' for n, s, l in t['stats'])
     pillars = ''.join(f'<li><span class="num">0{i+1}</span>{e(p)}</li>' for i, p in enumerate(t['pillars']))
     tools = ''.join(f'<span>{e(x)}</span>' for x in TOOLS)
     faq = ''.join(f'<details class="rv"{" open" if i==0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>' for i, (q, a) in enumerate(t['faq']))
@@ -491,7 +488,6 @@ def page(L):
    </div>
    <ol class="timeline">{tl}</ol>
   </div>
-  <div class="stats">{stats}</div>
  </div>
 </section>
 
