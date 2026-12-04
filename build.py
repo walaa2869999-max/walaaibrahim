@@ -95,7 +95,7 @@ C = {
   nidus_pill='شركتي', nidus_h='Nidus <em>Marketing</em>',
   nidus_tag='Where ideas originate.',
   nidus_p='أسّست Nidus Marketing في دبي لتطوير استراتيجيات تسويقية تجمع بناء الهوية وإنتاج المحتوى والوصول إلى الجمهور وإدارة الحملات ضمن خطة واحدة.',
-  pillars=['الشعار والعلامة البصرية','لوحة الألوان','الخطوط','نبرة العلامة'],
+  nidus_services=['استراتيجية التسويق وأبحاث السوق', 'بناء العلامة التجارية والهوية البصرية', 'إدارة منصات التواصل الاجتماعي', 'التصميم وكتابة المحتوى بالعربية والإنجليزية', 'إدارة الحملات المموّلة عبر المنصات الرقمية', 'إنتاج الفيديو والبودكاست', 'تسويق الفعاليات والورش', 'قياس الأداء وتحسين الحملات'],
   nidus_cta='تابع Nidus على إنستغرام',
   tools_pill='الأدوات', tools_h='صندوق <em>الأدوات</em>',
   faq_pill='أسئلة شائعة', faq_h='هل لديك <em>سؤال؟</em>', faq_lead='إن لم تجد إجابة عن سؤالك هنا، راسلني عبر واتساب.', faq_wa='اسأل على واتساب',
@@ -202,7 +202,7 @@ C = {
   nidus_pill='My company', nidus_h='Nidus <em>Marketing</em>',
   nidus_tag='Where ideas originate.',
   nidus_p="I built Nidus as a place where ideas don't just happen; they originate. A Dubai marketing and branding agency that ties visibility, content, followers and clicks to one strategy, because none of them work alone.",
-  pillars=['Logo & visual mark','Colour palette','Typography','Brand voice'],
+  nidus_services=['Marketing strategy and market research', 'Brand strategy and visual identity', 'Social media management', 'Design and bilingual content', 'Cross-platform paid advertising', 'Video and podcast production', 'Event and workshop promotion', 'Performance reporting and campaign optimisation'],
   nidus_cta='Follow Nidus on Instagram',
   tools_pill='Toolkit', tools_h='The <em>toolkit</em>',
   faq_pill='FAQ', faq_h='Got a <em>question?</em>', faq_lead="If your answer isn't here, message me on WhatsApp.", faq_wa='Ask on WhatsApp',
@@ -323,7 +323,7 @@ def page(L):
     teams_steps = ''.join(f'<li>{e(s)}</li>' for s in t['teams_steps'])
     team_wa = e('مرحباً ولاء، بدنا تدريب لفريق التسويق عندنا.' if L == 'ar' else 'Hi Walaa, we would like in-house AI marketing training for our team.')
     tl = ''.join(f'''<li class="rv{' now' if now else ''}"><time>{e(y)}</time><h3>{e(r)} <span>· {e(org)}</span></h3><p>{e(d)}</p></li>''' for y, r, org, d, now in t['timeline'])
-    pillars = ''.join(f'<li><span class="num">0{i+1}</span>{e(p)}</li>' for i, p in enumerate(t['pillars']))
+    nidus_services = ''.join(f'<li>{e(service)}</li>' for service in t['nidus_services'])
     tools = ''.join(f'<span>{e(x)}</span>' for x in TOOLS)
     faq = ''.join(f'<details class="rv"{" open" if i==0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>' for i, (q, a) in enumerate(t['faq']))
     opt = lambda xs: ''.join(f'<option>{e(x)}</option>' for x in xs)
@@ -500,7 +500,7 @@ def page(L):
    <h2 class="h2" id="nidus-h">{t['nidus_h']}</h2>
    <p class="nidus__tag" lang="en" dir="ltr">{e(t['nidus_tag'])}</p>
    <p class="lead">{e(t['nidus_p'])}</p>
-   <ul class="pillars">{pillars}</ul>
+   <ul class="pillars">{nidus_services}</ul>
    <a class="btn btn--ghost" href="{NIDUS_IG}" target="_blank" rel="noopener">{icon('ig')}<span>{e(t['nidus_cta'])}</span></a>
   </div>
  </div>
