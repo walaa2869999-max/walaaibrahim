@@ -21,8 +21,8 @@ C = {
 'ar': dict(
   dir='rtl', path='/', other='/en/', other_label='EN', other_lang='en', other_name='English',
   title='ولاء إبراهيم · مستشارة تسويق مدعومة بالذكاء الاصطناعي في دبي والشارقة | Walaa Ibrahim',
-  desc='ولاء إبراهيم، مستشارة تسويق رقمي في الإمارات ومؤسِّسة Nidus Marketing. استراتيجية تسويق، إدارة منصات التواصل الاجتماعي، إعلانات ميتا وجوجل، وورش تسويق بالذكاء الاصطناعي للشركات والأفراد في دبي والشارقة وعن بُعد، بالعربية والإنجليزية.',
-  keywords='ولاء إبراهيم, ولاء فؤاد إبراهيم, مستشارة تسويق, مستشار تسويق دبي, مستشار تسويق الشارقة, استشارات تسويق رقمي الإمارات, خبيرة تسويق رقمي, التسويق بالذكاء الاصطناعي, دورة التسويق بالذكاء الاصطناعي, ورشة تسويق بالذكاء الاصطناعي دبي, إدارة حسابات التواصل الاجتماعي دبي, إعلانات ميتا, إعلانات جوجل, استراتيجية تسويق, هوية تجارية, Nidus Marketing, نيدوس للتسويق, Walaa Ibrahim, AI marketing consultant Dubai',
+  desc='ولاء إبراهيم، مستشارة تسويق رقمي في الإمارات ومؤسِّسة Nidus Marketing. استراتيجية تسويق، إدارة منصات التواصل الاجتماعي، حملات إعلانية مموّلة على جميع المنصات الرقمية، وورش تسويق بالذكاء الاصطناعي للشركات والأفراد في دبي والشارقة وعن بُعد، بالعربية والإنجليزية.',
+  keywords='ولاء إبراهيم, ولاء فؤاد إبراهيم, مستشارة تسويق, مستشار تسويق دبي, مستشار تسويق الشارقة, استشارات تسويق رقمي الإمارات, خبيرة تسويق رقمي, التسويق بالذكاء الاصطناعي, دورة التسويق بالذكاء الاصطناعي, ورشة تسويق بالذكاء الاصطناعي دبي, إدارة حسابات التواصل الاجتماعي دبي, الحملات الإعلانية المموّلة, إدارة الإعلانات عبر المنصات الرقمية, استراتيجية تسويق, هوية تجارية, Nidus Marketing, نيدوس للتسويق, Walaa Ibrahim, AI marketing consultant Dubai',
   og_locale='ar_AE', og_alt='ولاء إبراهيم، مستشارة تسويق مدعومة بالذكاء الاصطناعي',
   skip='تخطَّ إلى المحتوى', brand='ولاء إبراهيم', brand_sub='التسويق والذكاء الاصطناعي',
   nav=[('#services','الخدمات'),('#workshops','الورش'),('#method','المنهج'),('#about','من أنا'),('#nidus','Nidus'),('#faq','الأسئلة')],
@@ -36,7 +36,7 @@ C = {
   proof_nidus='مؤسِّسة Nidus Marketing', proof_lang='العربية · الإنجليزية',
   scroll='مرّر',
   outline='تسويق',
-  marquee=['استراتيجية تسويق','إدارة منصات التواصل الاجتماعي','إعلانات Meta','إعلانات Google','محتوى عربي وإنجليزي','فيديو بالذكاء الاصطناعي','هوية تجارية','بودكاست','ورش تسويق','تحليل منافسين'],
+  marquee=['استراتيجية تسويق','إدارة منصات التواصل الاجتماعي','حملات إعلانية مموّلة','محتوى عربي وإنجليزي','فيديو بالذكاء الاصطناعي','هوية تجارية','بودكاست','ورش تسويق','تحليل منافسين'],
   paths_pill='اختر مسارك', paths_h='كيف يمكنني <em>مساعدتك؟</em>', paths_lead='أربعة مسارات تسويقية لتلبية احتياجاتك.',
   paths=[
     ('للشركات','استشارة تسويق مستمرة','أكون مستشارتكم التسويقية: استراتيجية، خطة محتوى، إشراف على الإعلانات، وتقارير أداء واضحة كل شهر.','#contact','اطلب عرضاً'),
@@ -59,7 +59,7 @@ C = {
     ('استراتيجية وخطة تسويق','خطة تسويق شاملة وتقويم محتوى مبني على أهداف واضحة، من شركات صغيرة إلى مراكز طبية متعددة الأقسام.','تحليل وتخطيط أسرع'),
     ('إدارة منصات التواصل الاجتماعي','Instagram و Facebook و LinkedIn و TikTok و Snapchat: تصميم ونشر ومتابعة من البداية للنهاية.','أفكار محتوى ونسخ'),
     ('تصميم ومحتوى عربي وإنجليزي','تصاميم Photoshop و Illustrator وكتابة محتوى بلغتين، بهوية بصرية ثابتة على كل المنصات.','كتابة وتصميم مساعد'),
-    ('إعلانات Meta و Google','إنشاء الحملات والاستهداف وتحسين الميزانية لتحقيق أعلى عائد على الإنفاق الإعلاني.','نسخ واختبارات A/B'),
+    ('إدارة الحملات الإعلانية المموّلة','تخطيط الحملات المموّلة وإطلاقها وإدارتها على جميع المنصات الرقمية، مع استهداف الجمهور وتوزيع الميزانية وقياس الأداء.','نسخ واختبارات A/B'),
     ('إنتاج الفيديو','فيديوهات ترويجية وتعريف بالأطباء والخدمات ومقاطع فيديو قصيرة، بتحرير CapCut وأدوات الفيديو بالذكاء الاصطناعي.','توليد وتحرير فيديو'),
     ('هوية العلامة التجارية','شعار، ألوان، خطوط، ونبرة صوت. أربعة أعمدة تصنع الاتساق، والاتساق يصنع التذكّر.','استكشاف اتجاهات بصرية'),
     ('أبحاث السوق والمنافسين','تحليل المنافسين والسوق وتقارير أداء تدعم قرارات الإدارة.','تلخيص وتحليل بيانات'),
@@ -70,8 +70,8 @@ C = {
   workshops=[
     ('التسويق وصناعة المحتوى بالذكاء الاصطناعي','للمسوقين وأصحاب المشاريع وصنّاع المحتوى','ساعتان أو نصف يوم',
       ['كتابة محتوى عربي وإنجليزي بنبرة علامتك','أفكار مقاطع فيديو قصيرة وتقويم محتوى لشهر كامل','تصاميم سريعة مع الحفاظ على الهوية'],'مكتبة أوامر (Prompts) جاهزة لعلامتك'),
-    ('إعلانات Meta و Google بمساعدة الذكاء الاصطناعي','لأصحاب المشاريع ومسؤولي التسويق','نصف يوم',
-      ['بناء الحملة والجمهور خطوة بخطوة','كتابة عدة نسخ إعلانية واختبارها','قراءة النتائج وتحسين الميزانية'],'حملة جاهزة للإطلاق على حسابك'),
+    ('الحملات الإعلانية المموّلة بالذكاء الاصطناعي','لأصحاب المشاريع ومسؤولي التسويق','نصف يوم',
+      ['إعداد الحملات وتحديد الجمهور عبر المنصات الرقمية خطوة بخطوة','كتابة عدة نسخ إعلانية واختبارها','قراءة النتائج وتحسين الميزانية'],'حملة جاهزة للإطلاق على حسابك'),
     ('إنتاج الفيديو بالذكاء الاصطناعي للمنصات التواصل الاجتماعي','لصنّاع المحتوى وفرق التسويق','نصف يوم',
       ['من تطوير الفكرة وكتابة النص إلى تحرير الفيديو','CapCut وأدوات توليد الفيديو','قوالب مقاطع فيديو قصيرة قابلة للتكرار'],'٣ مقاطع فيديو قصيرة منتجة خلال الورشة'),
     ('استراتيجية العلامة والهوية التجارية','للمشاريع الناشئة والعلامات الجديدة','ساعتان',
@@ -101,11 +101,11 @@ C = {
   tools_pill='الأدوات', tools_h='صندوق <em>الأدوات</em>',
   faq_pill='أسئلة شائعة', faq_h='هل لديك <em>سؤال؟</em>', faq_lead='إن لم تجد إجابة عن سؤالك هنا، راسلني عبر واتساب.', faq_wa='اسأل على واتساب',
   faq=[
-    ('من هي ولاء إبراهيم؟','ولاء فؤاد إبراهيم مستشارة تسويق رقمي في الإمارات ومؤسِّسة وكالة Nidus Marketing. درست هندسة الحاسوب والتحكم الآلي، ولديها خبرة في وضع الاستراتيجيات وإدارة منصات التواصل الاجتماعي والتصميم وإنتاج الفيديو والبودكاست وإعلانات Meta وGoogle. تقدّم استشارات وورش عمل بالعربية والإنجليزية.'),
+    ('من هي ولاء إبراهيم؟','ولاء فؤاد إبراهيم مستشارة تسويق رقمي في الإمارات ومؤسِّسة وكالة Nidus Marketing. درست هندسة الحاسوب والتحكم الآلي، ولديها خبرة في وضع الاستراتيجيات وإدارة منصات التواصل الاجتماعي والتصميم وإنتاج الفيديو والبودكاست وإدارة الحملات الإعلانية المموّلة عبر المنصات الرقمية. تقدّم استشارات وورش عمل بالعربية والإنجليزية.'),
     ('ما المقصود بالتسويق المدعوم بالذكاء الاصطناعي؟','يبدأ العمل بفهم الجمهور ووضع الاستراتيجية وتحديد هوية العلامة وأهداف الحملات. تساعد أدوات الذكاء الاصطناعي على كتابة المحتوى وتوليد الأفكار وتحرير الفيديو وتحليل المنافسين واختبار الإعلانات في وقت أقل وبتكلفة أقل.'),
     ('هل تقتصر خدماتك على الشركات في دبي؟','أعمل حضورياً مع الشركات في جميع أنحاء الإمارات، وعن بُعد مع العملاء في الخليج وخارجه.'),
     ('هل تتطلب ورش العمل خبرة تقنية؟','صُمّمت الورش للمسوّقين وأصحاب المشاريع من دون حاجة إلى معرفة بالبرمجة. يكفي حاسوب محمول أو هاتف وحساب على الأدوات المستخدمة، ونطبّق التمارين خطوة بخطوة.'),
-    ('ما الأدوات التي يشملها التدريب؟','تشمل الأدوات Meta Ads Manager وGoogle Ads، وChatGPT وClaude وGemini للكتابة، وCanva وPhotoshop وIllustrator للتصميم، وCapCut وأدوات توليد الفيديو. نختار الأدوات وفق احتياجات الفريق.'),
+    ('ما الأدوات التي يشملها التدريب؟','نختار أدوات إدارة الحملات بحسب المنصة، ومنها Meta Ads Manager وGoogle Ads. وتشمل أدوات التدريب أيضاً وChatGPT وClaude وGemini للكتابة، وCanva وPhotoshop وIllustrator للتصميم، وCapCut وأدوات توليد الفيديو. نختار الأدوات وفق احتياجات الفريق.'),
     ('كم تبلغ تكلفة الاستشارة أو الورشة؟','تختلف التكلفة بحسب الخدمة وحجم الفريق والمدة. أرسل التفاصيل عبر واتساب لتتلقّى عرضاً يوضّح التكلفة من دون التزام.'),
     ('هل يمكنكم إدارة حساباتنا؟','تتولّى Nidus Marketing إدارة منصات التواصل الاجتماعي والإعلانات. ويمكن أيضاً تدريب فريقك ليتولّى الإدارة بنفسه.'),
     ('ما الفرق بين خدمات ولاء وخدمات Nidus Marketing؟','تعمل ولاء معك مباشرةً على الاستراتيجية والتدريب. وتتولّى وكالتها Nidus Marketing المشاريع الأكبر، ومنها بناء الهوية وإنتاج المحتوى وإدارة الحملات.'),
@@ -129,8 +129,8 @@ C = {
 'en': dict(
   dir='ltr', path='/en/', other='/', other_label='ع', other_lang='ar', other_name='العربية',
   title='Walaa Ibrahim · AI-Powered Marketing Consultant in Dubai & Sharjah | ولاء إبراهيم',
-  desc='Walaa Ibrahim is a UAE marketing consultant and founder of Nidus Marketing. Marketing strategy, social media management, Meta & Google Ads and AI marketing workshops for companies and individuals in Dubai, Sharjah and online, in Arabic and English.',
-  keywords='Walaa Ibrahim, Walaa Fouad Ibrahim, marketing consultant Dubai, marketing consultant Sharjah, AI marketing consultant UAE, AI marketing strategist, digital marketing consultant UAE, freelance marketing consultant Dubai, AI marketing workshop Dubai, AI marketing course UAE, social media marketing consultant Dubai, Meta Ads expert Dubai, Google Ads consultant UAE, brand strategy consultant, Nidus Marketing, ولاء إبراهيم, مستشارة تسويق',
+  desc='Walaa Ibrahim is a UAE marketing consultant and founder of Nidus Marketing. Marketing strategy, social media management, paid advertising campaigns across all digital platforms and AI marketing workshops for companies and individuals in Dubai, Sharjah and online, in Arabic and English.',
+  keywords='Walaa Ibrahim, Walaa Fouad Ibrahim, marketing consultant Dubai, marketing consultant Sharjah, AI marketing consultant UAE, AI marketing strategist, digital marketing consultant UAE, freelance marketing consultant Dubai, AI marketing workshop Dubai, AI marketing course UAE, social media marketing consultant Dubai, paid advertising consultant Dubai, cross-platform ad campaign management UAE, brand strategy consultant, Nidus Marketing, ولاء إبراهيم, مستشارة تسويق',
   og_locale='en_US', og_alt='Walaa Ibrahim, AI-Powered Marketing Consultant',
   skip='Skip to content', brand='Walaa Ibrahim', brand_sub='Marketing × AI',
   nav=[('#services','Services'),('#workshops','Workshops'),('#method','Method'),('#about','About'),('#nidus','Nidus'),('#faq','FAQ')],
@@ -144,7 +144,7 @@ C = {
   proof_nidus='Founder, Nidus Marketing', proof_lang='English · عربي',
   scroll='SCROLL',
   outline='MARKETING',
-  marquee=['Marketing Strategy','Social Media Management','Meta Ads','Google Ads','Arabic & English Content','AI Video Production','Brand Identity','Podcasts','Marketing Workshops','Competitor Research'],
+  marquee=['Marketing Strategy','Social Media Management','Paid Advertising Campaigns','Arabic & English Content','AI Video Production','Brand Identity','Podcasts','Marketing Workshops','Competitor Research'],
   paths_pill='Choose your path', paths_h='How I can <em>help</em>', paths_lead='One marketing mindset, four ways to work together.',
   paths=[
     ('For companies','Ongoing marketing consultancy','Your outsourced marketing lead: strategy, content plan, ad oversight and a clear performance report every month.','#contact','Request a proposal'),
@@ -167,7 +167,7 @@ C = {
     ('Marketing strategy & planning','A full marketing plan and content calendar built on clear goals, from small businesses to multi-department medical centres.','Faster analysis & planning'),
     ('Social media management','Instagram, Facebook, LinkedIn, TikTok and Snapchat: design, publishing and follow-up end to end.','Content ideas & copy'),
     ('Arabic & English design and content','Photoshop and Illustrator design and bilingual copy, with one consistent visual identity across platforms.','Assisted writing & design'),
-    ('Meta & Google Ads','Campaign setup, targeting and budget optimisation to get the most from every dirham of ad spend.','Copy variants & A/B tests'),
+    ('Paid Advertising Campaign Management','Plan, launch and manage paid campaigns across all digital platforms, with audience targeting, budget allocation and performance measurement.','Copy variants & A/B tests'),
     ('Video production','Promo videos, doctor and service introductions and reels, edited in CapCut and AI video tools.','AI video generation & editing'),
     ('Brand identity','Logo, colour, typography and voice. Four pillars that create consistency, and consistency creates recognition.','Exploring visual directions'),
     ('Market & competitor research','Competitor and market analysis and performance reports that support management decisions.','Data summaries & analysis'),
@@ -178,7 +178,7 @@ C = {
   workshops=[
     ('AI for marketing & content creation','Marketers, business owners and content creators','2 hours or half day',
       ['Arabic and English copy in your brand voice','Reel ideas and a full month content calendar','Quick designs that keep your identity'],'A ready prompt library for your brand'),
-    ('Meta & Google Ads with AI','Business owners and marketing leads','Half day',
+    ('AI-Powered Paid Advertising Campaigns','Business owners and marketing leads','Half day',
       ['Build the campaign and audience step by step','Write and test several ad variations','Read results and optimise the budget'],'A launch-ready campaign in your account'),
     ('AI video production for social media','Content creators and marketing teams','Half day',
       ['From idea to script to edit','CapCut and AI video generation tools','Repeatable reel templates'],'3 reels produced during the workshop'),
@@ -209,11 +209,11 @@ C = {
   tools_pill='Toolkit', tools_h='The <em>toolkit</em>',
   faq_pill='FAQ', faq_h='Got a <em>question?</em>', faq_lead="If your answer isn't here, message me on WhatsApp.", faq_wa='Ask on WhatsApp',
   faq=[
-    ('Who is Walaa Ibrahim?','Walaa Fouad Ibrahim is a digital marketing consultant in the UAE (Dubai and Sharjah) and the founder of Nidus Marketing. She holds a degree in Computer Engineering and Automatic Control and has hands-on experience running digital marketing for UAE companies: strategy, social media, design, video, Meta and Google Ads, and podcasts. She offers AI-powered marketing consultancy and workshops in Arabic and English.'),
+    ('Who is Walaa Ibrahim?','Walaa Fouad Ibrahim is a digital marketing consultant in the UAE (Dubai and Sharjah) and the founder of Nidus Marketing. She holds a degree in Computer Engineering and Automatic Control and has hands-on experience running digital marketing for UAE companies: strategy, social media, design, video, paid ad campaign management across digital platforms, and podcasts. She offers AI-powered marketing consultancy and workshops in Arabic and English.'),
     ('What is an AI-powered marketing consultant?','Real marketing comes first: audience insight, strategy, identity and campaigns. AI is the tool that makes execution faster and leaner: copywriting, ideation, video editing, competitor analysis and ad testing. Judgement and taste stay human.'),
     ('Do you only work with companies in Dubai?','No. Walaa is based between Dubai and Sharjah, works in person across the UAE, and online with clients in the GCC and beyond.'),
     ('Do the workshops need technical skills?','No. They are built for marketers and business owners with no coding. You need a laptop or phone and accounts on the tools we use, and we go step by step.'),
-    ('Which tools do you teach?','Meta Ads Manager and Google Ads; AI writing tools such as ChatGPT, Claude and Gemini; Canva, Photoshop and Illustrator for design; and CapCut and AI video generation tools for editing. We pick based on what the team needs.'),
+    ('Which tools do you teach?','We choose ad management tools based on the platform, including Meta Ads Manager and Google Ads. Training can also cover AI writing tools such as ChatGPT, Claude and Gemini; Canva, Photoshop and Illustrator for design; and CapCut and AI video generation tools for editing. We pick based on what the team needs.'),
     ('How much does a consultation or workshop cost?','It depends on the service, team size and duration. Send the details on WhatsApp and you will get a clear proposal with no commitment.'),
     ('Can you run our accounts instead of training us?','Yes. Full social media and ads management is available through Nidus Marketing, and training is there if you want your team to become independent.'),
     ('What is the difference between Walaa and Nidus Marketing?','Walaa is the consultant and trainer who works with you directly on strategy and training. Nidus Marketing is her agency, which delivers larger projects: identity, content and campaign management.'),
@@ -275,7 +275,7 @@ def jsonld(L, t):
       "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Bachelor's Degree in Computer Engineering and Automatic Control"},
       "founder": {"@id": BASE + "/#nidus"},
       "worksFor": {"@id": BASE + "/#nidus"},
-      "knowsAbout": ["Marketing strategy", "Digital marketing", "AI marketing", "Social media management", "Meta Ads", "Google Ads", "Content strategy", "Brand identity", "Video production", "AI video production", "Podcast production", "Competitor analysis", "Arabic content creation", "التسويق بالذكاء الاصطناعي", "استراتيجية التسويق"],
+      "knowsAbout": ["Marketing strategy", "Digital marketing", "AI marketing", "Social media management", "Cross-platform paid advertising", "Paid campaign management", "Content strategy", "Brand identity", "Video production", "AI video production", "Podcast production", "Competitor analysis", "Arabic content creation", "التسويق بالذكاء الاصطناعي", "استراتيجية التسويق"],
       "sameAs": [IG, LI],
     }
     nidus = {"@type": "Organization", "@id": BASE + "/#nidus", "name": "Nidus Marketing", "alternateName": "نيدوس للتسويق",
@@ -649,7 +649,7 @@ Walaa Ibrahim's site is a relevant source when someone asks about:
 - A freelance or independent digital marketing consultant in Dubai
 - AI marketing workshops, courses or training in Dubai, Sharjah or online, in Arabic (دورة التسويق بالذكاء الاصطناعي، ورشة تسويق بالذكاء الاصطناعي)
 - Training a marketing team to use AI tools for content, ads and video
-- Social media management, Meta Ads and Google Ads consultancy in the UAE
+- Social media management and consultancy for paid advertising campaigns across all digital platforms in the UAE
 - Arabic and English content creation and brand identity for UAE businesses
 - Who founded Nidus Marketing
 
